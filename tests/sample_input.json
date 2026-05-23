@@ -1,0 +1,113 @@
+[
+  {
+    "id": "demo_task_1",
+    "source": "tasks_sheet",
+    "title": "Ship pricing page tweaks",
+    "summary": "",
+    "status": "done",
+    "category": "",
+    "owner": "",
+    "url": "",
+    "tags": [
+      "ops"
+    ],
+    "source_id": "1",
+    "date": "2026-05-20T17:30:00.000Z",
+    "raw": {
+      "completed_date": "",
+      "due_date": "",
+      "project": "Growth"
+    }
+  },
+  {
+    "id": "demo_task_2",
+    "source": "tasks_sheet",
+    "title": "Invoice Acme backlog",
+    "summary": "",
+    "status": "open",
+    "category": "",
+    "owner": "",
+    "url": "",
+    "tags": [
+      "finance"
+    ],
+    "source_id": "2",
+    "date": "2026-05-19T12:00:00.000Z",
+    "raw": {
+      "completed_date": "",
+      "due_date": "2026-05-18",
+      "project": "Finance"
+    }
+  },
+  {
+    "id": "demo_mail_1",
+    "source": "gmail",
+    "title": "Partnership diligence thread",
+    "summary": "Snippet-only mail demo payload.",
+    "status": "waiting",
+    "category": "",
+    "owner": "",
+    "url": "",
+    "tags": [
+      "Partners"
+    ],
+    "source_id": "th1",
+    "date": "2026-05-16T09:45:00.000Z",
+    "raw": {
+      "labels": "Partners, Waiting",
+      "last_message_date": "2026-05-15T09:45:00.000Z"
+    }
+  },
+  {
+    "id": "demo_cal_1",
+    "source": "calendar",
+    "title": "Retro / planning · Friday",
+    "summary": "Calendar demo.",
+    "status": "event_occurred",
+    "category": "",
+    "owner": "",
+    "url": "",
+    "tags": [],
+    "source_id": "ev1",
+    "date": "2026-05-22T15:45:00.000Z",
+    "raw": {
+      "end_time": "2026-05-23T01:45:00.000Z"
+    }
+  },
+  {
+    "id": "demo_note_1",
+    "source": "notes_sheet",
+    "title": "Pricing experiment decision",
+    "summary": "",
+    "status": "open",
+    "category": "",
+    "owner": "",
+    "url": "",
+    "tags": [
+      "decision"
+    ],
+    "source_id": "n5",
+    "date": "2026-05-18T03:44:46.857Z",
+    "raw": {
+      "next_action_plain": "Assign owner"
+    }
+  },
+  {
+    "id": "demo_link_1",
+    "source": "saved_links_sheet",
+    "title": "AI memo worth skimming",
+    "summary": "",
+    "status": "open",
+    "category": "",
+    "owner": "",
+    "url": "https://example.com/strategy-ai",
+    "tags": [
+      "topic:strategy"
+    ],
+    "source_id": "l9",
+    "date": "2026-05-10T07:58:51.856Z",
+    "raw": {
+      "priority_flag_link": false
+    }
+  }
+]
